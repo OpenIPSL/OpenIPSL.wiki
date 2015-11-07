@@ -1,1 +1,1 @@
-![iTesla Logo](/images/logos.png =250x)
+[[/images/logos.png]]
