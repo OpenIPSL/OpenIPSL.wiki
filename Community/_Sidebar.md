@@ -6,7 +6,7 @@
 - [[Our contributors]]
 - [[Testimonials]]  
 
-**[[Contributing]]**
+**[[Contributing-home]]**
 - [Development]
 - [Documentation]
 
