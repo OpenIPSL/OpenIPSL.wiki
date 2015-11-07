@@ -5,7 +5,7 @@
 - [References](References)
 - [Publications](Publications)
 - [Development Guidelines](DevGuide)
-- [Contributing](Contributing)
+- [Contributing](Contributing-home)
 - [Contact] (Talk-to-us)
 
 **Useful resources**  

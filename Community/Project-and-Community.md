@@ -5,7 +5,7 @@ Let's build the future of Power System modeling.
 
 ## Contributing
 
-To get involved, share your ideas, and collaborate with us, head to our [[Contributing-home]] home page.
+To get involved, share your ideas, and collaborate with us, head to our [[Contributing home]] home page.
 
 ## Improve iPSL:
 

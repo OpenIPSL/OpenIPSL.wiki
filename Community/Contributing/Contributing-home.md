@@ -9,7 +9,7 @@ In order to show that the model has been validated against a reference, please u
 parameter isValidated = True annotation (Dialog(group="Validation"));
 ```
 
-A validation report should also be submitted by email to info@itesla-ipsl.org. A template is available at [[Submission-Template.zip].
+A validation report should also be submitted by email to info@itesla-ipsl.org. A template is available at [[Submission-Template.zip]].
 It should contain:
 
 - A short report describing your component model, as well as the validation test.
