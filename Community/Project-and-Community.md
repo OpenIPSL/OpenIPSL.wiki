@@ -10,7 +10,7 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 ## Improve iPSL:
 
 * [Ticket system] [issues] - report bugs and make feature requests
-* [Snowplow wiki] [wiki] - fork it to contribute tips and documentation
+* [iPSL wiki] [wiki] - fork it to contribute tips and documentation
 
 [issues]: https://github.com/itesla/ipsl/issues
 [wiki]:https://github.com/itesla/ipsl/wiki
