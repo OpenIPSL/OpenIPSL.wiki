@@ -30,4 +30,4 @@ Here is a complete list of the contributor (alphabetical order):
 - Luigi Vanfretti
 - Mengjia Zhang
 
-[[/smarts-lab-contributors.PNG]]
+[[/Community/our-community/smarts-lab-contributors.PNG]]
