@@ -1,7 +1,12 @@
-The iPSL library has been developed as part of a research project involving several partner institutions.
-The list of publications that has been written about the library and its models can be found below.
+The OpenIPSL library emerged as a fork of iPSL, which was been developed as part of a research project involving several partner institutions.
 
-If you use iPSL in your work or research, all we ask you in exchange is that you cite the following papers, according to your use. 
+The list of publications written about iPSL library and its models can be found below. 
+
+If you use iPSL in your work or research, we kindly ask you to cite (preferably), the following paper:
+L. Vanfretti, T. Rabuzin, M. Baudette, and M. Murad, iTesla Power Systems Library (iPSL): A Modelica library for phasor time-domain simulations, SoftwareX, Available online 18 May 2016, ISSN 2352-7110, [DOI: 10.1016/j.softx.2016.05.001.](http://dx.doi.org/10.1016/j.softx.2016.05.001.).
+Link to Publisher's Website: [SoftwareX](http://www.sciencedirect.com/science/article/pii/S2352711016300097)
+
+Otherwise, you cite one of the following papers, according to a specific use of OpenIPSL:
 
 - M. Zhang, M. Baudette, J. Lavenius, S. Løvlund, and L. Vanfretti, “Modelica Implementation and Software-to-Software Validation of Power System Component Models Commonly used by Nordic TSOs for Dynamic Simulations,” In Proceedings of the 56th Conference on Simulation and Modelling (SIMS 56), 7-9 October 2015, Linköking, Sweden. Paper available [here](https://www.openmodelica.org/events/sims-2015).
 - M. Sabate, G. Leon, M. Halat, J.B. Heyberger, F.J. Gomez and L. Vanfretti, “Aspects of Power System Modeling, Initialization and Simulation using the Modelica Language,” IEEE PowerTech 2015. Download paper [here](http://www.itesla-project.eu/system/resources/BAhbBlsHOgZmSSJIMjAxNS8wNy8wOC8wOV81OV81Nl83N18wNGFfUGFwZXJfUG93ZXJfc3lzdGVtX21vZGVsaW5nX01vZGVsaWNhLnBkZgY6BkVU/04a_Paper_Power_system_modeling_Modelica.pdf)
