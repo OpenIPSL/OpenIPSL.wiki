@@ -4,7 +4,7 @@ The list of publications written about iPSL library and its models can be found 
 
 If you use iPSL in your work or research, we kindly ask you to cite (preferably), the following paper:
 
-* L. Vanfretti, T. Rabuzin, M. Baudette, and M. Murad, iTesla Power Systems Library (iPSL): A Modelica library for phasor time-domain simulations, SoftwareX, Available online 18 May 2016, ISSN 2352-7110, [DOI: 10.1016/j.softx.2016.05.001.](http://dx.doi.org/10.1016/j.softx.2016.05.001.)
+* L. Vanfretti, T. Rabuzin, M. Baudette, and M. Murad, iTesla Power Systems Library (iPSL): A Modelica library for phasor time-domain simulations, SoftwareX, Available online 18 May 2016, ISSN 2352-7110, [DOI: 10.1016/j.softx.2016.05.001.](http://dx.doi.org/10.1016/j.softx.2016.05.001)
 * Link to Publisher's Website: [SoftwareX](http://www.sciencedirect.com/science/article/pii/S2352711016300097)
 
 Otherwise, you cite one of the following papers, according to a specific use of OpenIPSL:
