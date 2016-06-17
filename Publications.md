@@ -1,8 +1,8 @@
 The OpenIPSL library emerged as a fork of iPSL, which was been developed as part of a research project involving several partner institutions.
 
-The list of publications written about iPSL library and its models can be found below. 
+The list of publications written about OpenIPSL library and its models can be found below. 
 
-If you use iPSL in your work or research, we kindly ask you to cite (preferably), the following paper:
+If you use OpenIPSL in your work or research, we kindly ask you to cite (preferably), the following paper:
 
 * L. Vanfretti, T. Rabuzin, M. Baudette, and M. Murad, iTesla Power Systems Library (iPSL): A Modelica library for phasor time-domain simulations, SoftwareX, Available online 18 May 2016, ISSN 2352-7110, [DOI: 10.1016/j.softx.2016.05.001.](http://dx.doi.org/10.1016/j.softx.2016.05.001)
 * Link to Publisher's Website: [SoftwareX](http://www.sciencedirect.com/science/article/pii/S2352711016300097)
