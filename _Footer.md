@@ -1,1 +1,2 @@
-[[/images/puppy.png]{width:  25%; height: 25%;}]
+**SmarTS-Lab - OpenIPSL**
+[[/images/puppy.png|width=200px]]
