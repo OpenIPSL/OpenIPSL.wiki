@@ -1,1 +1,1 @@
-[[/images/logos.png]]
+[[/images/puppy.png]]
